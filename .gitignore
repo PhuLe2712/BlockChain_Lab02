@@ -1,0 +1,15 @@
+# Python virtual environment
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Private keys and secrets
+private_keys.txt
+recipient_private_key.txt
+.env
+
+# Generated raw transaction
+spend_raw.hex
